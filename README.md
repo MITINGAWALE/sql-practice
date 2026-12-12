@@ -2,5 +2,5 @@
 SQL Revision and Practice.
 Practicing SQL Skills with Problem Statements from Leetcode at first. Part of Data Engineering track.
 
-1757. [Recyclable and Low Fat Products] (https://leetcode.com/problems/recyclable-and-low-fat-products/) |(1757_recyclable_low_fat.sql)
+1757. [Recyclable and Low Fat Products] (https://leetcode.com/problems/recyclable-and-low-fat-products/) |([1757_recyclable_low_fat.sql](https://github.com/MITINGAWALE/sql-practice/blob/main/1757_recyclable_low_fat.sql))
 a
