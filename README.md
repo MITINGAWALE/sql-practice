@@ -9,3 +9,4 @@ Practising SQL with problem statements from LeetCode first. Part of my Data Engi
 | 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | [595_big_countries.sql](595_big_countries.sql) |
 | 1148 | [Article_Views_I](https://leetcode.com/problems/article-views-i/) | [1148_Article_Views_I.sql](1148_Article_Views_I.sql) |
 | 1683 | [Invalid_Tweets](https://leetcode.com/problems/invalid-tweets/) | [1683_Invalid_Tweets.sql](1683_Invalid_Tweets.sql) |
+| 1378 | [Replace_Employee_ID_With_The_Unique_Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | [1378_replace_employee_id.sql](1378_replace_employee_id.sql) |
